@@ -1,0 +1,9 @@
+[theme]
+base="light"
+
+# Colores principales
+primaryColor="#0004ffff"          # Azul (botones inputs)
+backgroundColor="#FFF8E1"       # Fondo general, amarillo muy claro
+secondaryBackgroundColor="#FFE066" # Sidebar / widgets, amarillo suave
+textColor="#333333"             # Texto principal (oscuro para leer bien)
+font="sans serif"                # Tipografía limpia y moderna
